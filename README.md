@@ -22,6 +22,17 @@ In short: BIMCraft was 2.8× faster with cleaner BIM semantics, because it gives
 
 The IFC figures come from `analysis/ifc_compare.py` (IfcOpenShell 0.9); raw output in `analysis/ifc_compare_results.json`.
 
+## The two models
+
+Same 3D view of the final model from each run, two angles.
+
+| BIMCraft 0.8.0 | Revit 2026 |
+|---|---|
+| ![BIMCraft model, view 1](images/bimcraft_3d_1.png) | ![Revit model, view 1](images/revit_3d_1.png) |
+| ![BIMCraft model, view 2](images/bimcraft_3d_2.png) | ![Revit model, view 2](images/revit_3d_2.png) |
+
+For a closer look, open the native models or the A0 sheets (PDF) in `bimcraft/` and `revit/`.
+
 ## What's inside
 
 | Folder | Content |
@@ -31,6 +42,7 @@ The IFC figures come from `analysis/ifc_compare.py` (IfcOpenShell 0.9); raw outp
 | `revit/` | Native `.rvt` model, IFC4 export, A0 sheet as PDF, the agent's final report |
 | `analysis/` | The IFC comparison script and its results |
 | `video/` | The side-by-side video, 16:9 and 4:5 |
+| `images/` | 3D views of both final models |
 
 ## How the test was run
 
